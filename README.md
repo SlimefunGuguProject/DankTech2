@@ -6,18 +6,7 @@
 
 ## 下载
 
-**自动更新**: 汉化版构建#1及以上版本包含自动更新功能，默认开启。
-
-点击这里下载 DankTech2: [下载 DankTech2](https://builds.guizhanss.net/ybw0014/DankTech2/master)
-
-<p align="center">
-  <a href="https://github.com/ybw0014/DankTech2/actions/workflows/maven.yml">
-    <img src="https://github.com/ybw0014/DankTech2/actions/workflows/maven.yml/badge.svg" alt="Java CI"/>
-  </a>
-  <a href="https://builds.guizhanss.net/ybw0014/DankTech2/master">
-    <img src="https://builds.guizhanss.net/f/ybw0014/DankTech2/master/badge.svg" alt="Build status"/>
-  </a>
-</p>
+[下载 DankTech2](https://resources.guizhanss.com/plugin/DankTech2)
 
 ## 特性
 
